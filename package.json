@@ -23,7 +23,7 @@
     "license": "MIT",
     "author": "John Facey II",
     "dependencies": {
-        "cordova-android": "7.1.4",
+        "cordova-android": "14.0.1",
         "cordova-plugin-whitelist": "^1.3.3"
     },
     "cordova": {
